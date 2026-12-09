@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.0.1",
-  "minSupportedVersion": "1.0.1",
+  "latestVersion": "1.0.2",
+  "minSupportedVersion": "1.0.2",
   "forceUpdate": true,
-  "releaseNotes": "v1.0.1 — Swapped Achievements & How to Play buttons, added notification dots & NEW badges for unseen unlocks/monarchs/wardrobe items, and updated feedback email.",
+  "releaseNotes": "v1.0.2 — Swapped Achievements & How to Play buttons, added notification dots & NEW badges for unseen unlocks/monarchs/wardrobe items, updated feedback email, and added AD_ID permission & native debug symbols.",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.mennymade.foolsdecree"
 }
